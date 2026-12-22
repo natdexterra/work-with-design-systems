@@ -37,6 +37,8 @@ Between inspect and build, the skill always pauses for the user to decide what t
 
 **Always pass `skillNames: "work-with-design-systems"` when calling `use_figma` as part of this skill.** This is a logging parameter — it does not affect execution.
 
+**Open a file session first.** When the Figma server offers `create_session`, call it with the file key and a short task description before the first file call, read-only work included, and pass the returned `sessionId` on every later call that accepts it.
+
 ## Prerequisites
 
 **You MUST invoke the `figma-use` skill (Skill tool: `skill: "figma-use"`) before every `use_figma` call.** It contains critical Plugin API rules, gotchas, and script templates. Never call `use_figma` without it.
