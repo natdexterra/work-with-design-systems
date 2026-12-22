@@ -171,7 +171,7 @@ Phase 6 (sync to code) requires file write access. Available in Claude Code, Cur
 
 - [Figma MCP server](https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/) connected (remote server recommended)
 - The `figma-use` skill installed (comes with the Figma plugin for Claude Code and Cursor)
-- A Full or Dev seat. Figma rate-limits MCP read tools per plan — Professional: 10 calls/min, 200/day; Organization: 15/min, 200/day; Enterprise: 20/min, 600/day — so scope inspect runs to the component sets you need
+- A Full or Dev seat. Figma limits MCP read tools per plan and seat, per day. A Full seat has 5,000 calls on Professional, 7,500 on Organization and 10,000 on Enterprise; a Dev seat has 200, 200 and 600. On a Dev seat, scope inspect runs to the component sets you need
 
 ## Usage
 

@@ -2,6 +2,18 @@
 
 ## [Unreleased]
 
+### 2026-12-22
+
+The rate limits follow the table Figma publishes now, and the skill opens a file session before its first call.
+
+#### Fixed
+
+- **The rate limits were out of date.** Critical Rule #2, `edge-cases.md` and the README gave tiers per minute and per day (Professional: 10 a minute, 200 a day). Figma's `rate-limits-access` page lists daily limits by seat: a Full seat has 5,000 calls on Professional, 7,500 on Organization and 10,000 on Enterprise; a Dev seat has 200, 200 and 600; View and Collab seats have 20 a month. All three places carry that table and the per-minute advice is gone. The reason for the validation ladder is stated for both seats: the daily cap on a Dev seat, and on a Full seat the weight of a screenshot that says nothing about a binding.
+
+#### Added
+
+- **A file session before the first call.** Where the Figma server offers `create_session`, the skill calls it with the file key and a task description before any file call, read-only work included, and passes the `sessionId` on.
+
 ### 2026-10-20
 
 The touch-target check names the WCAG tier it measures, and the validator warns on text pairs between 3:1 and 4.5:1; `npm test` runs 77 checks over six fixtures.
